@@ -81,6 +81,7 @@ async function addChildHandle() {
       children.value.push(c);
     }
   }
+  closeDialog();
 }
 
 function closeDialog() {
